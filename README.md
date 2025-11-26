@@ -5,6 +5,7 @@
 **Relative-Museformer** is a symbolic music generation model (MIDI) based on a hybrid Transformer architecture. This project proposes a theoretical and practical unification between the **Relative Attention** mechanisms (*Music Transformer*) and the **Fine/Coarse-Grained Hierarchical Structure** (*Museformer*).
 
 Trained on the **MusicNet** dataset, the model is capable of generating multi-instrumental polyphonic compositions with high rhythmic and harmonic coherence.
+https://www.kaggle.com/datasets/imsparsh/musicnet-dataset/data?select=musicnet_midis
 
 ## 🎵 Motivation & Methodology
 
